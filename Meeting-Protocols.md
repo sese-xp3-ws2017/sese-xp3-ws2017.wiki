@@ -1,6 +1,6 @@
-# Protocols
-Summary of all meetings and decicions.
+# Meeting Protocols
 
+Summary of all meetings and decicions.
 
 ## Meeting 2017.11.07
 
