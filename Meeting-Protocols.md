@@ -33,3 +33,4 @@ over TS: @lkerck, @querqueq, @Alwaysgone, @a-kraschitzer and @Laszlo32
 * commit as often as possible
 * commit and push when you stop working
 * add templates for issues and pull request
+* change merge requests to pull requests in the documentation
